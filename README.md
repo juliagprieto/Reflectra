@@ -14,7 +14,7 @@ A complete Python-based tool for **thin-film optical reflectance analysis**, sup
 
 This software accompanies the publication:
 
-**“TITLE OF THE ARTICLE” (to be updated)**  
+**“Unveiling buried air gaps and interface inhomogeneities in van der Waals stacks via micro-reflectance mapping” (to be updated)**  
 Please cite the paper when using this tool.
 
 ---
@@ -43,7 +43,7 @@ Implemented in `filmstack.py`, using:
 
 - Full transfer-matrix method  
 - Support for **arbitrary number of layers** (up to 4 GUI-configurable)  
-- Material dispersion loaded from `Index_refraction/*.txt`  
+- Material dispersion loaded from `refractive_index/*.txt`  
 - Optional **NA integration**: if NA > 0, reflectance is computed as angular average  
 - Unpolarized reflectance (default), with polarization support available internally  
 
@@ -86,9 +86,9 @@ Undo is also supported.
 ## Installation
 
 ### 1. Clone the repository
-git clone https://github.com/yourname/reflectance-software.git
+git clone https://github.com/juliagprieto/Reflectra.git
 
-cd reflectance-software
+cd Reflectra
 
 
 ### 2. Install dependencies  
@@ -156,7 +156,7 @@ spectrometer_controller.py
 acquisition_worker.py
 fitting_worker.py
 
-/Index_refraction
+/refractive_index
 Si.txt
 hBN.txt
 <other materials>
@@ -175,7 +175,7 @@ hBN.txt
 To add a new material:
 
 1. Create a file:  
-   `Index_refraction/MaterialName.txt`
+   `refractive_index/MaterialName.txt`
 
 2. Format:
 wavelength(µm) n k
