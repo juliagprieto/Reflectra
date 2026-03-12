@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated publication."
+authors:
+  - family-names: "YourLastName"
+    given-names: "Julia"
+title: "Reflectance Software"
+version: "1.0.0"
+date-released: 2025-01-01
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "YourLastName"
+      given-names: "Julia"
+  title: "TITLE OF THE ARTICLE (TO BE UPDATED)"
+  journal: "JOURNAL NAME (TO BE UPDATED)"
+  year: 2025
+  volume: TBD
+  issue: TBD
+  pages: TBD
+  doi: "DOI_TO_BE_ADDED"
