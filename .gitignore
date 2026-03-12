@@ -1,0 +1,47 @@
+# -------------------------
+# Python cache and artifacts
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# -------------------------
+# Virtual environments
+# -------------------------
+venv/
+.env/
+.env.*
+.venv/
+
+# -------------------------
+# VS Code settings
+# -------------------------
+.vscode/
+.history/
+*.code-workspace
+
+# -------------------------
+# OS generated files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Data outputs or temporary files
+# -------------------------
+*.csv
+*.tsv
+*.h5
+*.tmp
+*.bak
+
+# -------------------------
+# Jupyter notebooks checkpoints
+# -------------------------
+.ipynb_checkpoints/
